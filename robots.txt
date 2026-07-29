@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://best-seocho-karaoke.xyz/sitemap.xml
 Sitemap: https://best-seocho-karaoke.xyz/sitemap-index.xml
